@@ -2422,16 +2422,16 @@ __metadata:
     eslint: "npm:^10.5.0"
     eslint-plugin-unicorn: "npm:^66.0.0"
     puppeteer: "npm:^25.1.0"
-    puppeteer-stealth-launcher: "npm:^1.0.1"
+    puppeteer-stealth-launcher: "npm:^1.1.0"
     tsdown: "npm:^0.22.2"
     typescript: "npm:^6.0.3"
     typescript-eslint: "npm:^8.61.0"
   languageName: unknown
   linkType: soft
 
-"puppeteer-stealth-launcher@npm:^1.0.1":
-  version: 1.0.1
-  resolution: "puppeteer-stealth-launcher@npm:1.0.1"
+"puppeteer-stealth-launcher@npm:^1.1.0":
+  version: 1.1.0
+  resolution: "puppeteer-stealth-launcher@npm:1.1.0"
   dependencies:
     "@zorilla/puppeteer-extra": "npm:^1.0.2"
     "@zorilla/puppeteer-extra-plugin-adblocker": "npm:^1.0.3"
@@ -2440,7 +2440,7 @@ __metadata:
     "@zorilla/puppeteer-extra-plugin-user-preferences": "npm:^1.0.2"
   peerDependencies:
     puppeteer: "*"
-  checksum: 10c0/78b31824835018ac6d564fe8415646ba46bc7711fb4cdbdc8e9fd0ba1fbf9c6a8ec3a8a8d910462163a2a2ff8756083998dad935965ca7bdfe0fc8fb78ccc7f6
+  checksum: 10c0/009a60955a86a699db21d023188580e9c0ae8921c5a1f8b17789977c004c7fabb4e4be6d28480698f75b6f66c0e7ce022783f5f4570377bf6c33dee0c6b0c578
   languageName: node
   linkType: hard
 
