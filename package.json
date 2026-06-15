@@ -1,0 +1,47 @@
+{
+  "name": "puppeteer-ddl",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "exports": {
+    "import": "./dist/index.mjs",
+    "types": "./dist/index.d.mts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/node-ecosystem/puppeteer-ddl.git"
+  },
+  "homepage": "https://github.com/node-ecosystem/puppeteer-ddl#readme",
+  "bugs": {
+    "url": "https://github.com/node-ecosystem/puppeteer-ddl/issues"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "lint": "eslint src/**/*.{ts,tsx} *.ts",
+    "build": "tsdown",
+    "test": "yarn node --test test/*.test.ts",
+    "od": "yarn outdated",
+    "install-chrome": "puppeteer browsers install chrome"
+  },
+  "dependencies": {
+    "puppeteer": "^25.1.0",
+    "puppeteer-stealth-launcher": "^1.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "@yarnpkg/sdks": "^3.3.0",
+    "eslint": "^10.5.0",
+    "eslint-plugin-unicorn": "^66.0.0",
+    "tsdown": "^0.22.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.61.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "yarn@4.16.0"
+}
