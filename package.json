@@ -29,7 +29,7 @@
   },
   "dependencies": {
     "puppeteer": "^25.1.0",
-    "puppeteer-stealth-launcher": "^1.0.1"
+    "puppeteer-stealth-launcher": "^1.1.0"
   },
   "devDependencies": {
     "@types/node": "^25.9.3",
@@ -38,7 +38,7 @@
     "eslint-plugin-unicorn": "^66.0.0",
     "tsdown": "^0.22.2",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.61.0"
+    "typescript-eslint": "^8.61.1"
   },
   "engines": {
     "node": ">=22"
