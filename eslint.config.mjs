@@ -18,7 +18,6 @@ export default pluginTypescript.config(
       'unicorn/no-keyword-prefix': 0,
       'unicorn/no-null': 0,
       'unicorn/numeric-separators-style': 0,
-      'unicorn/prefer-await': 0,
       'unicorn/prefer-node-protocol': 0,
       'unicorn/prevent-abbreviations': 0
     }

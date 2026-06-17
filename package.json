@@ -21,7 +21,7 @@
     "dist"
   ],
   "scripts": {
-    "lint": "eslint src/**/*.{ts,tsx} *.ts",
+    "lint": "eslint src/**/*.ts",
     "build": "tsdown",
     "test": "yarn node --test test/*.test.ts",
     "od": "yarn outdated",
