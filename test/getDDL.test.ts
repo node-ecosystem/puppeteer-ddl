@@ -1,6 +1,7 @@
 import { test, describe } from 'node:test'
 import assert from 'node:assert'
 import launchBrowser from 'puppeteer-stealth-launcher'
+
 import { filespayouts } from '../src/index.ts'
 
 const init = async () => {
