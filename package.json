@@ -21,6 +21,7 @@
     "dist"
   ],
   "scripts": {
+    "start": "node start.ts",
     "lint": "eslint src/**/*.ts",
     "build": "tsdown",
     "test": "yarn node --test test/*.test.ts",
