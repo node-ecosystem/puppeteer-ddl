@@ -4,7 +4,7 @@ import launchBrowser from 'puppeteer-stealth-launcher'
 import { filespayouts } from '../src/index.ts'
 
 const init = async () => {
-  const browser = await launchBrowser({ filters: ['getfinefile.com'] })
+  const browser = await launchBrowser()
   const [page] = await browser.pages()
   return { browser, page }
 }

@@ -3,6 +3,28 @@ import type { ElementHandle, Page } from 'puppeteer'
 import interceptDDLFromRequest from '../interceptDDLFromRequest.ts'
 
 const getDirectDownloadLink = async (page: Page, url: string) => {
+  await page.evaluateOnNewDocument(() => {
+    const blockedDomains = ['crowdoatmeal.xyz']
+    document.addEventListener('click', (e) => {
+      const el = (e.target as HTMLElement).closest('a')
+
+      if (el) {
+        const href = el.href.toLowerCase()
+        // 1. BLOCK ADVERTISING: If the link leads to getfinefile.com, cancel everything
+        if (blockedDomains.some(domain => href.includes(domain))) {
+          e.preventDefault()   // Stop the browser from opening the URL
+          e.stopPropagation()  // Prevent site scripts from registering the click
+          return               // Exit the function immediately
+        }
+
+        // 2. DEFAULT BEHAVIOR: If it's a legitimate link, just remove the _blank
+        if (el.getAttribute('target') === '_blank') {
+          el.removeAttribute('target')
+        }
+      }
+    }, { capture: true }) // 'true' to ensure we intercept the click BEFORE the site can react to it
+  })
+
   console.log(`🌐 Go to URL: ${url}`)
   await page.goto(url, { waitUntil: 'domcontentloaded' })
 
