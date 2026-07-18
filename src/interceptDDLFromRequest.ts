@@ -2,7 +2,7 @@ import { setTimeout } from 'node:timers/promises'
 import type { Page } from 'puppeteer'
 
 const interceptDDLFromRequest = (page: Page) => new Promise<string>(async (resolve, reject) => {
-  const requestHandler = (request: any) => {
+  const requestHandler = (request: import('puppeteer').HTTPRequest) => {
     const reqUrl = request.url()
 
     // Let the requests to the page itself pass through
