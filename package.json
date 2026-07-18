@@ -28,20 +28,20 @@
     "install-chrome": "puppeteer browsers install chrome"
   },
   "dependencies": {
-    "puppeteer": "^25.1.0",
-    "puppeteer-stealth-launcher": "^1.0.1"
+    "puppeteer": "^25.3.0",
+    "puppeteer-stealth-launcher": "^2.0.0"
   },
   "devDependencies": {
-    "@types/node": "^25.9.3",
+    "@types/node": "^26.1.1",
     "@yarnpkg/sdks": "^3.3.0",
-    "eslint": "^10.5.0",
-    "eslint-plugin-unicorn": "^66.0.0",
-    "tsdown": "^0.22.2",
+    "eslint": "^10.7.0",
+    "eslint-plugin-unicorn": "^72.0.0",
+    "tsdown": "^0.22.9",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.61.0"
+    "typescript-eslint": "^8.64.0"
   },
   "engines": {
     "node": ">=22"
   },
-  "packageManager": "yarn@4.16.0"
+  "packageManager": "yarn@4.17.1"
 }
