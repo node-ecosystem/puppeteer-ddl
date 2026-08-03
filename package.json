@@ -29,17 +29,17 @@
     "install-chrome": "puppeteer browsers install chrome"
   },
   "dependencies": {
-    "puppeteer": "^25.3.0",
+    "puppeteer": "^25.4.0",
     "puppeteer-stealth-launcher": "^2.0.0"
   },
   "devDependencies": {
-    "@types/node": "^26.1.1",
-    "@yarnpkg/sdks": "^3.3.0",
-    "eslint": "^10.7.0",
+    "@types/node": "^26.1.2",
+    "@yarnpkg/sdks": "^3.3.1",
+    "eslint": "^10.8.0",
     "eslint-plugin-unicorn": "^72.0.0",
-    "tsdown": "^0.22.9",
+    "tsdown": "^0.22.14",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.64.0"
+    "typescript-eslint": "^8.65.0"
   },
   "engines": {
     "node": ">=22"
